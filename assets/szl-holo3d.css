@@ -1,0 +1,9 @@
+/* szl-holo3d v1 — glass HUD + fail-closed fallback */
+#szl-holo3d{position:fixed;inset:0;width:100%;height:100%;display:block;z-index:0}
+body>main{position:relative;z-index:2}
+.holo3d-hud{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;z-index:3;display:flex;gap:8px;flex-wrap:wrap;justify-content:center;max-width:94vw;pointer-events:none}
+.holo3d-hud .chip{font:600 10.5px/1.6 ui-monospace,monospace;letter-spacing:.08em;color:#e8f0fa;background:rgba(8,16,26,.72);border:1px solid #1b2a38;border-radius:999px;padding:4px 12px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+.holo3d-hud .chip.ok{color:#69e8a0;border-color:#1f4a38}
+.holo3d-hud .chip.off{color:#ff7b93;border-color:#5a2333}
+.holo3d-hud .chip.note{color:#f0cf6e;border-color:#4a3f22}
+.holo3d-tip{position:fixed;z-index:4;opacity:0;pointer-events:none;font:600 11px/1.4 ui-monospace,monospace;color:#04140f;background:#3af4c8;border-radius:6px;padding:3px 8px;transform:translate(-50%,-160%);transition:opacity .15s}

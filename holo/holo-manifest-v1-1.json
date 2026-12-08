@@ -1,0 +1,26 @@
+{
+ "artifacts": [
+  ".gitattributes",
+  "Dockerfile",
+  "README.md",
+  "app.py",
+  "assets",
+  "assets/szl-card",
+  "assets/szl-card/mesh-receipts.svg",
+  "assets/szl-card/org-context.svg",
+  "assets/szl-holo3d.css",
+  "assets/szl-holo3d.js",
+  "receipts",
+  "receipts/holo3d-v1-20261115.json",
+  "requirements.txt",
+  "static",
+  "static/index.html"
+ ],
+ "generated_utc": "2026-11-26T23:33:42Z",
+ "head": "cd5ecac8507f75530ed5270fc4a32cf713956e59",
+ "kind": "space",
+ "renderer": "device stdlib fibonacci-axon v11",
+ "repo": "SZLHOLDINGS/living-anatomy",
+ "schema": "szl-holo-card/v1.1-ds-sp",
+ "sig_namespace": "file"
+}

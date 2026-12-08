@@ -1,0 +1,20 @@
+{
+ "schema": "szl.holo3d/v1",
+ "ts": "2026-11-15T04:55:27.898476+00:00",
+ "space": "SZLHOLDINGS/living-anatomy",
+ "change": "3D holographic layer v1: Three.js r182 (WebGL2 baseline), GLSL holo shader (scanlines+fresnel+additive), glass HUD, live fail-closed sources, honest rendered-vs-measured labels. Additive layer; page degrades gracefully without WebGL.",
+ "mode": "mesh",
+ "leaders_leveraged": [
+  "spatial-hud \u2014 instanced particles, Fibonacci sphere, custom GLSL, glass HUD (github.com/nitishhansa1/spatial-hud)",
+  "HOLO.SYS holographic shader visualizer \u2014 scanlines + fresnel rim (github.com/YasirAwan4831/holographic-shader-visualizer-three.Js)",
+  "Three.js r182 \u2014 WebGL2 baseline, WebGPU-forward 2026 leader stack",
+  "Brain-Storm neuroanatomical atlas \u2014 measured-vs-rendered honesty labelling doctrine"
+ ],
+ "files_changed": [
+  "assets/szl-holo3d.js (new)",
+  "assets/szl-holo3d.css (new)",
+  "static/index.html (additive 3D layer)"
+ ],
+ "salad_lane": "szl-train-anatomy-r1 \u2014 dataset SZLHOLDINGS/anatomy-brain-datasets-corpus-v1, adapter SZLHOLDINGS/salad-anatomy-r1",
+ "receipt_author": "Vibe CTO lane (owner delegation 2026-11-15)"
+}
