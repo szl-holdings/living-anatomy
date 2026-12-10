@@ -1,26 +1,17 @@
 name: Source parity
-
 on:
   push:
+    branches: [main]
   pull_request:
-
 permissions:
   contents: read
-
 jobs:
   verify-source:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          python-version: "3.12"
-      - name: Reject serialized placeholder files
-        shell: bash
-        run: |
-          if grep -R -n --exclude-dir=.git --exclude='*.svg' "\[object Object\]" .; then
-            echo "Serialized placeholder detected"
-            exit 1
-          fi
-      - name: Compile application
-        run: python -m py_compile app.py
+          persist-credentials: false
+      - name: Verify the pinned Space mirror and parse Python and JSON
+        run: python3 -I -B tools/check_mirror.py
