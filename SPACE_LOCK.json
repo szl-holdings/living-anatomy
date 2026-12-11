@@ -1,87 +1,95 @@
 {
-  "files": {
-    "Dockerfile": {
-      "bytes": 225,
-      "sha256": "78ca7644df8957e707ae32e03a9fdb36e9d536ae7d1dd8eea6df6cf4eaf4b551"
-    },
-    "README.md": {
-      "bytes": 3284,
-      "sha256": "b9b98d6727b343cc5dec22f1912a842a5e5d1bb80cda76d44754658a161a854f"
-    },
-    "app.py": {
-      "bytes": 4470,
-      "sha256": "de1c2a698a3e84dc6bd6b7c2d70f2a24463b71ba9d08106961f99bc766a32c08"
-    },
-    "assets/holo_stats_3d.svg": {
-      "bytes": 6083,
-      "sha256": "819a778f79d80139e1d851f4b2e4b086094e826e15ede7bfce36718525bd5770"
-    },
-    "assets/szl-card/mesh-receipts.svg": {
-      "bytes": 6007,
-      "sha256": "e2ec8f99d35ccdaa3a2a7d2efc1551f186e53012ff84b56dbc994b36fef659db"
-    },
-    "assets/szl-card/org-context.svg": {
-      "bytes": 1744,
-      "sha256": "cd7090a350bed6168133489b1f97e4968c0320d8961fec08e7d9950bfd6ea23f"
-    },
-    "assets/szl-holo3d.css": {
-      "bytes": 1013,
-      "sha256": "24d8049692e4a63ff1d570afab0a9c425b4fc659ee73c6d138865c659b8f44a4"
-    },
-    "assets/szl-holo3d.js": {
-      "bytes": 9625,
-      "sha256": "11ab17b2e62968fe5744f596ae90424a3fa77d841516493ce73d301cc7fe8db0"
-    },
-    "holo/banner.svg": {
-      "bytes": 2005,
-      "sha256": "43b953c114fc8ce91cc707f16bae805089d286ab21d3c8d6e757254f3340b5a5"
-    },
-    "holo/chain.svg": {
-      "bytes": 2252,
-      "sha256": "acf02cab0bf0490451acc1f2e6b6372ca115b511a6173fd0831737e7b26252ba"
-    },
-    "holo/holo-manifest-v1-1.json": {
-      "bytes": 622,
-      "sha256": "d18ecd6d318ebb03a0de7d0db2c18569dc5222dcd4a136321539177f88b997f3"
-    },
-    "holo/holo-manifest-v1-1.json.sig": {
-      "bytes": 294,
-      "sha256": "ebaeedefb2b5f44a41247bc0da9d3623ed434af42472919e388034ba2dc5a2f3"
-    },
-    "holo/metrics.svg": {
-      "bytes": 3973,
-      "sha256": "881fa285d0f1de53e8fd593b012f08653e65ea8174b2f5a3a34d3305fb208369"
-    },
-    "holo/receipt-chain-3d-v1-1.svg": {
-      "bytes": 2062,
-      "sha256": "703f635f36435aaef8948b3d92e3d52b101318d369ab05f875fa3937746281b6"
-    },
-    "receipts/holo3d-v1-20261115.json": {
-      "bytes": 1174,
-      "sha256": "497fed2131869d49d17387f44b70da5d4e896adabafbe89e9f77726648f9a026"
-    },
-    "requirements.txt": {
-      "bytes": 33,
-      "sha256": "1815bb94d71a3bb14cd095e6783080ce7b0329155500d6e91116aae00eda076c"
-    },
-    "static/index.html": {
-      "bytes": 17043,
-      "sha256": "15c684853829b109e0700ff08851e14813f54bd8c6cb27947c16b94b3fb66942"
-    },
-    "static/receipt-feed.public.json": {
-      "bytes": 25565,
-      "sha256": "04f1b2594219bf28203f4ea3b15e30a93bdfd4199bb6f36b49fc25ca5d1893ed"
-    },
-    "static/space_node_map.json": {
-      "bytes": 15756,
-      "sha256": "0e8652867fd52483820b6eac956f437ab855bb702b3c2bad6f08b911503e310c"
-    },
-    "static/szl_receipt_feed_client.js": {
-      "bytes": 9261,
-      "sha256": "3f20120fa99b80aadf2758193dc8ff87cea8b72a7dda64c294f565859ac50042"
-    }
+ "source": "SZLHOLDINGS/living-anatomy",
+ "schema": "space-lock/v1",
+ "revision": "b73374937518a6fe14a0316ea28e3a212426d273",
+ "files": {
+  "Dockerfile": {
+   "bytes": 225,
+   "sha256": "78ca7644df8957e707ae32e03a9fdb36e9d536ae7d1dd8eea6df6cf4eaf4b551"
   },
-  "revision": "478edb73ab03c5125bd414f58ba6d437b381b688",
-  "schema": "space-lock/v1",
-  "source": "SZLHOLDINGS/living-anatomy"
+  "README.md": {
+   "bytes": 3284,
+   "sha256": "b9b98d6727b343cc5dec22f1912a842a5e5d1bb80cda76d44754658a161a854f"
+  },
+  "app.py": {
+   "bytes": 4470,
+   "sha256": "de1c2a698a3e84dc6bd6b7c2d70f2a24463b71ba9d08106961f99bc766a32c08"
+  },
+  "assets/holo_stats_3d.svg": {
+   "bytes": 6083,
+   "sha256": "819a778f79d80139e1d851f4b2e4b086094e826e15ede7bfce36718525bd5770"
+  },
+  "assets/szl-card/mesh-receipts.svg": {
+   "bytes": 6007,
+   "sha256": "e2ec8f99d35ccdaa3a2a7d2efc1551f186e53012ff84b56dbc994b36fef659db"
+  },
+  "assets/szl-card/org-context.svg": {
+   "bytes": 1744,
+   "sha256": "cd7090a350bed6168133489b1f97e4968c0320d8961fec08e7d9950bfd6ea23f"
+  },
+  "assets/szl-holo3d.css": {
+   "bytes": 1013,
+   "sha256": "24d8049692e4a63ff1d570afab0a9c425b4fc659ee73c6d138865c659b8f44a4"
+  },
+  "assets/szl-holo3d.js": {
+   "bytes": 9625,
+   "sha256": "11ab17b2e62968fe5744f596ae90424a3fa77d841516493ce73d301cc7fe8db0"
+  },
+  "holo/banner.svg": {
+   "bytes": 2005,
+   "sha256": "43b953c114fc8ce91cc707f16bae805089d286ab21d3c8d6e757254f3340b5a5"
+  },
+  "holo/chain.svg": {
+   "bytes": 2252,
+   "sha256": "acf02cab0bf0490451acc1f2e6b6372ca115b511a6173fd0831737e7b26252ba"
+  },
+  "holo/holo-manifest-v1-1.json": {
+   "bytes": 622,
+   "sha256": "d18ecd6d318ebb03a0de7d0db2c18569dc5222dcd4a136321539177f88b997f3"
+  },
+  "holo/holo-manifest-v1-1.json.sig": {
+   "bytes": 294,
+   "sha256": "ebaeedefb2b5f44a41247bc0da9d3623ed434af42472919e388034ba2dc5a2f3"
+  },
+  "holo/metrics.svg": {
+   "bytes": 3973,
+   "sha256": "881fa285d0f1de53e8fd593b012f08653e65ea8174b2f5a3a34d3305fb208369"
+  },
+  "holo/receipt-chain-3d-v1-1.svg": {
+   "bytes": 2062,
+   "sha256": "703f635f36435aaef8948b3d92e3d52b101318d369ab05f875fa3937746281b6"
+  },
+  "receipts/holo3d-v1-20261115.json": {
+   "bytes": 1174,
+   "sha256": "497fed2131869d49d17387f44b70da5d4e896adabafbe89e9f77726648f9a026"
+  },
+  "requirements.txt": {
+   "bytes": 33,
+   "sha256": "1815bb94d71a3bb14cd095e6783080ce7b0329155500d6e91116aae00eda076c"
+  },
+  "static/index.html": {
+   "bytes": 17310,
+   "sha256": "865a3227fe4fa7b76942b763d598487b3cec7a36bfce10eaf3f0cacb5e15c4e6"
+  },
+  "static/receipt-feed.public.json": {
+   "bytes": 25565,
+   "sha256": "04f1b2594219bf28203f4ea3b15e30a93bdfd4199bb6f36b49fc25ca5d1893ed"
+  },
+  "static/space_node_map.json": {
+   "bytes": 15756,
+   "sha256": "0e8652867fd52483820b6eac956f437ab855bb702b3c2bad6f08b911503e310c"
+  },
+  "static/szl-space-hologram.css": {
+   "bytes": 21086,
+   "sha256": "33583ba8682a07b2eca6234891abdf5b30f51ec2c93958d49f81b7b117cd0a07"
+  },
+  "static/szl-space-hologram.js": {
+   "bytes": 27716,
+   "sha256": "935b9240e58873f9a6b9fdb37290df12e487008da78777091a64597d3aa49508"
+  },
+  "static/szl_receipt_feed_client.js": {
+   "bytes": 9261,
+   "sha256": "3f20120fa99b80aadf2758193dc8ff87cea8b72a7dda64c294f565859ac50042"
+  }
+ }
 }
