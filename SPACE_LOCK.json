@@ -1,15 +1,15 @@
 {
  "source": "SZLHOLDINGS/living-anatomy",
  "schema": "space-lock/v1",
- "revision": "b73374937518a6fe14a0316ea28e3a212426d273",
+ "revision": "9fc04f5fc72256f9e978fa4963eb12cc3d057e1b",
  "files": {
   "Dockerfile": {
    "bytes": 225,
    "sha256": "78ca7644df8957e707ae32e03a9fdb36e9d536ae7d1dd8eea6df6cf4eaf4b551"
   },
   "README.md": {
-   "bytes": 3284,
-   "sha256": "b9b98d6727b343cc5dec22f1912a842a5e5d1bb80cda76d44754658a161a854f"
+   "bytes": 3686,
+   "sha256": "b3434844c88e6fce5a842ab9e5d563e90553eeeef243ceacfd6791d267a85e6e"
   },
   "app.py": {
    "bytes": 4470,
