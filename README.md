@@ -18,6 +18,10 @@ license: apache-2.0
 
 # The Living Anatomy — the organism, live from the public chain
 <!-- HOLO3D:v1 -->
+## Scope and data boundary
+
+Clinical scope is UNKNOWN: the excerpt does not state whether the repository is non-clinical, how patient data or PHI are handled, or whether data are synthetic-only. It states that numbers are fetched at load time from the public hash-chained receipts dataset, nothing is cached, and the page fails closed when the chain is unreachable. The card is not itself a receipt.
+
 ## SZL Holo-Stats 3D
 
 ![SZL Holo-Stats 3D](assets/holo_stats_3d.svg)
