@@ -1,6 +1,6 @@
 # Space mirror: living-anatomy
 
-[Hugging Face snapshot](https://huggingface.co/spaces/SZLHOLDINGS/living-anatomy/tree/478edb73ab03c5125bd414f58ba6d437b381b688) · [file digests](SPACE_LOCK.json)
+[Space page](https://huggingface.co/spaces/SZLHOLDINGS/living-anatomy) · [Locked snapshot](https://huggingface.co/spaces/SZLHOLDINGS/living-anatomy/tree/9fc04f5fc72256f9e978fa4963eb12cc3d057e1b) · [file digests](SPACE_LOCK.json)
 
 This backing repository mirrors the Space at the linked revision. It does not publish to Hugging Face. The lock covers all files from that snapshot except the provider's LFS attributes. The GitHub license, tools, workflows, lock and wire records are local metadata.
 
