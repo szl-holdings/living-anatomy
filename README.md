@@ -67,7 +67,7 @@ Chain: huggingface.co/datasets/SZLHOLDINGS/frontier-54-runs
 
 A receipt-bearing dataset of the [SZL Holdings](https://huggingface.co/SZLHOLDINGS) estate: every artifact family carries its dated audit and source links.
 
-- **Repo:** [SZLHOLDINGS/living-anatomy](https://huggingface.co/SZLHOLDINGS/living-anatomy)
+- **Repo:** [SZLHOLDINGS/living-anatomy](https://huggingface.co/spaces/SZLHOLDINGS/living-anatomy)
 - **Canonical source:** https://github.com/szl-holdings (org)
 
 <p><img src="assets/szl-card/mesh-receipts.svg" alt="Receipt families" width="720" /></p>
