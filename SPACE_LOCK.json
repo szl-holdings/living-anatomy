@@ -1,7 +1,7 @@
 {
  "source": "SZLHOLDINGS/living-anatomy",
  "schema": "space-lock/v1",
- "revision": "9fc04f5fc72256f9e978fa4963eb12cc3d057e1b",
+ "revision": "a7ca4614dc50227272014b7ec1a26b0018e87c67",
  "files": {
   "Dockerfile": {
    "bytes": 225,
@@ -12,8 +12,8 @@
    "sha256": "b3434844c88e6fce5a842ab9e5d563e90553eeeef243ceacfd6791d267a85e6e"
   },
   "app.py": {
-   "bytes": 4470,
-   "sha256": "de1c2a698a3e84dc6bd6b7c2d70f2a24463b71ba9d08106961f99bc766a32c08"
+   "bytes": 5327,
+   "sha256": "851032ccc702e0e2106036aa8c2d5f604a36d17a6556c06ff26036f938dbf274"
   },
   "assets/holo_stats_3d.svg": {
    "bytes": 6083,
@@ -68,12 +68,12 @@
    "sha256": "1815bb94d71a3bb14cd095e6783080ce7b0329155500d6e91116aae00eda076c"
   },
   "static/index.html": {
-   "bytes": 17310,
-   "sha256": "865a3227fe4fa7b76942b763d598487b3cec7a36bfce10eaf3f0cacb5e15c4e6"
+   "bytes": 17346,
+   "sha256": "f2fd5e4fcf09ce8b9017dc1d207c57ebeb92b55cacf1bb8aa9435394bd317908"
   },
   "static/receipt-feed.public.json": {
-   "bytes": 25565,
-   "sha256": "04f1b2594219bf28203f4ea3b15e30a93bdfd4199bb6f36b49fc25ca5d1893ed"
+   "bytes": 25570,
+   "sha256": "3d1cc71bab24000f7aa45e2e041e92b4e9ee0dd73950f4457bf4bee4ccf77680"
   },
   "static/space_node_map.json": {
    "bytes": 15756,
@@ -88,8 +88,8 @@
    "sha256": "935b9240e58873f9a6b9fdb37290df12e487008da78777091a64597d3aa49508"
   },
   "static/szl_receipt_feed_client.js": {
-   "bytes": 9261,
-   "sha256": "3f20120fa99b80aadf2758193dc8ff87cea8b72a7dda64c294f565859ac50042"
+   "bytes": 11263,
+   "sha256": "8808747a09432a54acb03daf109d933942611441c5e1dc3ce428bf4e2aedb339"
   }
  }
 }

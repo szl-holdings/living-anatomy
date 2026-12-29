@@ -14,7 +14,7 @@
   "immutable_receipt_s": 7776000,
   "live_state_registry_s": 604800
  },
- "generated_at": "2026-12-04T05:13:43Z",
+ "generated_at": "2026-12-15T00:33:43Z",
  "generator": "Rikuy executor build_feed_v1_1.py (draft, box-local, no upload, no Space edit)",
  "honesty": {
   "evidence_levels": [
@@ -276,34 +276,34 @@
    "status": "OK",
    "values": [
     {
-     "display": "91",
+     "display": "129",
      "evidence": "REPORTED",
      "json_pointer": null,
      "name": "public_models",
      "note": "Hub listing metadata, not a receipt; anonymous read sees public repos only",
      "reason": null,
      "source_id": "hub_models_szlholdings",
-     "value": 91
+     "value": 129
     },
     {
-     "display": "170",
+     "display": "143",
      "evidence": "REPORTED",
      "json_pointer": null,
      "name": "public_datasets",
      "note": "Hub listing metadata, not a receipt; anonymous read sees public repos only",
      "reason": null,
      "source_id": "hub_datasets_szlholdings",
-     "value": 170
+     "value": 143
     },
     {
-     "display": "76",
+     "display": "55",
      "evidence": "REPORTED",
      "json_pointer": null,
      "name": "public_spaces",
      "note": "Hub listing metadata, not a receipt; anonymous read sees public repos only",
      "reason": null,
      "source_id": "hub_spaces_szlholdings",
-     "value": 76
+     "value": 55
     }
    ],
    "vertical": "estate"
@@ -469,7 +469,7 @@
  "schema": "szl.spaces.receipt-feed/v1.1",
  "sources": [
   {
-   "age_s": 2161509,
+   "age_s": 3095109,
    "freshness": "STALE",
    "max_age_s": 604800,
    "observed_at": "2026-11-09T04:48:35Z",
@@ -486,7 +486,7 @@
    "visibility": "public"
   },
   {
-   "age_s": 2053119,
+   "age_s": 2986719,
    "freshness": "FRESH",
    "max_age_s": 7776000,
    "observed_at": "2026-11-10T10:55:05Z",
@@ -503,7 +503,7 @@
    "visibility": "public"
   },
   {
-   "age_s": 2152244,
+   "age_s": 3085844,
    "freshness": "FRESH",
    "max_age_s": 7776000,
    "observed_at": "2026-11-09T07:23:00Z",
@@ -520,7 +520,7 @@
    "visibility": "public"
   },
   {
-   "age_s": 2047282,
+   "age_s": 2980882,
    "freshness": "FRESH",
    "max_age_s": 7776000,
    "observed_at": "2026-11-10T12:32:22Z",
@@ -537,7 +537,7 @@
    "visibility": "public"
   },
   {
-   "age_s": 301,
+   "age_s": 933902,
    "freshness": "FRESH",
    "listing": {
     "canonicalization": "UTF-8; unique paths; sorted by Unicode code point; LF-separated; trailing LF",
@@ -564,58 +564,58 @@
    "visibility": "public"
   },
   {
-   "age_s": 313,
+   "age_s": 14,
    "freshness": "FRESH",
    "max_age_s": 86400,
-   "observed_at": "2026-12-04T05:08:30Z",
+   "observed_at": "2026-12-15T00:33:29Z",
    "observed_at_basis": "capture_manifest",
    "origin_url": "https://huggingface.co/api/spaces?author=SZLHOLDINGS&limit=1000",
    "path": "https://huggingface.co/api/spaces?author=SZLHOLDINGS&limit=1000",
    "pin_mode": "per_build_observation",
    "reason": null,
    "receipt_schema": null,
-   "sha256": "84330269c601a069db880ad933dbffaad244cc42691995270654520a1aed0206",
+   "sha256": "77357a64fcb64f509f0723bf3bcda5bae70245b09641c54680788a43b0fc34ce",
    "source_id": "hub_spaces_szlholdings",
    "source_kind": "hub_observation",
    "status": "OK",
    "visibility": "public"
   },
   {
-   "age_s": 203,
+   "age_s": 14,
    "freshness": "FRESH",
    "max_age_s": 86400,
-   "observed_at": "2026-12-04T05:10:20Z",
+   "observed_at": "2026-12-15T00:33:29Z",
    "observed_at_basis": "capture_manifest",
    "origin_url": "https://huggingface.co/api/models?author=SZLHOLDINGS&limit=1000",
    "path": "https://huggingface.co/api/models?author=SZLHOLDINGS&limit=1000",
    "pin_mode": "per_build_observation",
    "reason": null,
    "receipt_schema": null,
-   "sha256": "e04c568c50ed89670cb97bc23e8773fbe3ae1507bca22d8b9ad12bee0d1c1ede",
+   "sha256": "367aed03e07a5d710be16d4bdb242d8bfd2e99506404ab3d787388af0069fd50",
    "source_id": "hub_models_szlholdings",
    "source_kind": "hub_observation",
    "status": "OK",
    "visibility": "public"
   },
   {
-   "age_s": 203,
+   "age_s": 14,
    "freshness": "FRESH",
    "max_age_s": 86400,
-   "observed_at": "2026-12-04T05:10:20Z",
+   "observed_at": "2026-12-15T00:33:29Z",
    "observed_at_basis": "capture_manifest",
    "origin_url": "https://huggingface.co/api/datasets?author=SZLHOLDINGS&limit=1000",
    "path": "https://huggingface.co/api/datasets?author=SZLHOLDINGS&limit=1000",
    "pin_mode": "per_build_observation",
    "reason": null,
    "receipt_schema": null,
-   "sha256": "ee18842da04af0ab8713f8ea48584e9e94021683991c7f4fa0edbf6c1e4089fe",
+   "sha256": "b3ac0af8f494da7747dfa37c7f565576262eef535bac809d819eb45e0656f660",
    "source_id": "hub_datasets_szlholdings",
    "source_kind": "hub_observation",
    "status": "OK",
    "visibility": "public"
   },
   {
-   "age_s": 225,
+   "age_s": 933825,
    "embedded_copies": [
     {
      "canonical_equal": false,

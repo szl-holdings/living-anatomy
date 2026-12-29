@@ -45,6 +45,24 @@
     return null;
   }
 
+  /* Freshness (client-side, Dec 14 draft). The feed's status is a build-time verdict; a page
+   * can be read long after the build. So the client re-checks each source at render time:
+   * age = now - observed_at. If age > max_age_s the source is STALE and every figure that
+   * reads it renders UNKNOWN with reason SOURCE_STALE, so a page never shows OK past max_age.
+   * A source that declares max_age_s but has no parseable observed_at fails closed the same way.
+   * Sources without max_age_s (v1 feeds) are left to their build-time status. Nothing is invented. */
+  function nowMs() {
+    return (typeof root.SZL_FEED_NOW_MS === "number" && isFinite(root.SZL_FEED_NOW_MS)) ? root.SZL_FEED_NOW_MS : Date.now();
+  }
+  function sourceFreshness(src, atMs) {
+    if (!src || typeof src.max_age_s !== "number" || !isFinite(src.max_age_s)) return { stale: false, age_s: null, reason: null };
+    var obs = (typeof src.observed_at === "string") ? Date.parse(src.observed_at) : NaN;
+    if (!isFinite(obs)) return { stale: true, age_s: null, reason: "SOURCE_OBSERVED_AT_MISSING" };
+    var age = Math.floor(((typeof atMs === "number" ? atMs : nowMs()) - obs) / 1000);
+    if (age > src.max_age_s) return { stale: true, age_s: age, reason: "SOURCE_STALE" };
+    return { stale: false, age_s: age, reason: null };
+  }
+
   function nodeById(feed, nid) {
     if (!nid || !feed) return null;
     for (var i = 0; i < feed.nodes.length; i++) {
@@ -75,6 +93,14 @@
       out.source_status = src.status;
     }
     out.note = v.note || null;
+    /* Client-side freshness wins over the build-time status: past max_age -> STALE, UNKNOWN. */
+    var fr = sourceFreshness(src);
+    if (fr.stale) {
+      out.source_status = "STALE";
+      out.reason = fr.reason;
+      out.recorded_value = null;
+      return out;
+    }
     out.recorded_value = (v.recorded_value !== undefined) ? v.recorded_value : null;
     out.evidence = v.evidence || UNKNOWN;
 
@@ -146,6 +172,15 @@
       for (var j = 0; j < copies.length; j++) {
         var c = copies[j];
         if (c.copy_id === want || c.copy_id === copyId) {
+          var cf = sourceFreshness(feed.sources[i]);
+          if (cf.stale) {
+            out.status = "STALE";
+            out.display = UNKNOWN;
+            out.reason = cf.reason;
+            out.canonical_equal = (typeof c.canonical_equal === "boolean") ? c.canonical_equal : null;
+            out.source_ref = c.source_ref || null;
+            return out;
+          }
           out.status = c.status;
           out.display = c.display || (c.status === "OK" ? "OK" : UNKNOWN);
           out.canonical_equal = (typeof c.canonical_equal === "boolean") ? c.canonical_equal : null;
@@ -206,6 +241,7 @@
     feedUrl: feedUrl, mapUrl: mapUrl, spaceId: spaceId,
     load: load, loadMap: loadMap, loadAll: loadAll,
     figure: figure, figureForSpace: figureForSpace, embeddedCopy: embeddedCopy,
-    render: render, validateShape: validateShape, mappingEntry: mappingEntry
+    render: render, validateShape: validateShape, mappingEntry: mappingEntry,
+    sourceFreshness: sourceFreshness
   };
 })(typeof window !== "undefined" ? window : globalThis);
