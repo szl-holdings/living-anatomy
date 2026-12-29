@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <meta name="theme-color" content="#04070d"/>
 <title>SZL Living Anatomy — the organism, read from the receipt feed</title>
-<link rel="stylesheet" href="./assets/szl-holo3d.css"/>
+<!-- Legacy mesh overlay intentionally excluded. -->
 <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.182.0/build/three.module.js"}}</script>
 <style>
 :root{--bg:#04070d;--ink:#e8f0fa;--mut:#8fa3bd;--cy:#5ce8de;--gd:#f0cf6e;--rd:#ff7b93;--gr:#69e8a0}
@@ -37,10 +37,6 @@ footer{margin-top:40px;border-top:1px solid #16233a;padding-top:14px;font-size:1
   <link rel="stylesheet" href="./szl-space-hologram.css" data-szl-space-holo-v2="style" />
 </head>
 <body>
-<canvas id="szl-holo3d" aria-hidden="true"></canvas>
-<div id="szl-holo3d-hud" class="holo3d-hud" role="status"></div>
-<div id="szl-holo3d-tip" class="holo3d-tip"></div>
-<script>window.SZL_HOLO3D={"mode": "mesh", "hud": {"title": "LIVING ANATOMY \u2014 3D HOLOGRAPHIC v1"}, "sources": [["/api/mesh", "mesh"], ["/healthz", "health"]], "honesty": "Mesh figures: UNKNOWN (SOURCE_STALE). Layout is procedural. Fails closed when the feed is unreachable."};</script>
 <script>
 window.SZL_SPACE_ID = "SZLHOLDINGS/living-anatomy";
 /* Host: none chosen (HOST_OPTIONS.md). This same-origin path is option (c) as a local default only. */
@@ -48,7 +44,7 @@ window.SZL_RECEIPT_FEED_URL = "./receipt-feed.public.json";
 window.SZL_SPACE_NODE_MAP_URL = "./space_node_map.json";
 </script>
 <script src="./szl_receipt_feed_client.js"></script>
-<script type="module" src="./assets/szl-holo3d.js"></script>
+<!-- Use the packaged viewer and receipt-feed status only. -->
 <main>
   <p class="k">SZL HOLDINGS · THE LIVING ANATOMY · RECEIPT FEED</p>
   <h1>The organism, rendered from its receipts.</h1>
@@ -166,7 +162,12 @@ function szlAnatomyHero(pair) {
 }
 /* Chain table: rows are a bounded sample of at most 8 from /api/receipts, never a receipt count.
  * The hero receipts count comes from the feed above. */
-fetch("/api/receipts").then(r=>r.json()).then(d=>{
+fetch("/api/receipts?limit=8").then(r=>{
+  if (!r.ok) throw Error("receipt read failed");
+  return r.json();
+}).then(d=>{
+  if (!Array.isArray(d.receipts) || !d.receipts.length || d.receipts.length > 8 ||
+      d.receipts.some(r => !r.data || r.status === "UNREADABLE")) throw Error("incomplete sample");
   const t = document.getElementById("chaintable");
   t.innerHTML = "<tr><th>receipt</th><th>schema</th><th>verdict / key</th></tr>" +
     d.receipts.slice(-8).reverse().map(r=>{
@@ -177,11 +178,16 @@ fetch("/api/receipts").then(r=>r.json()).then(d=>{
       return `<tr><td class="mut">${esc(r.path)}</td><td>${esc(dd.schema||"—")}</td><td>${esc(key)}</td></tr>`;
     }).join("");
 }).catch(()=>{ document.getElementById("chaintable").innerHTML = "<tr><td class='mut'>receipt list unreachable — UNKNOWN</td></tr>"; });
-fetch("/api/census").then(r=>r.json()).then(d=>{
+fetch("/api/census").then(r=>{
+  if (!r.ok) throw Error("census read failed");
+  return r.json();
+}).then(d=>{
+  if (!Array.isArray(d.legs) || !d.legs.some(leg => Array.isArray(leg.runs) && leg.runs.length))
+    throw Error("no census rows");
   const t = document.getElementById("censustable");
   let rows = "<tr><th>model</th><th>abstain</th><th>verdict</th></tr>";
   for (const leg of d.legs||[]) for (const run of leg.runs||[])
-    rows += `<tr><td><b>${esc(run.model)}</b></td><td>${run.abstained}/${run.probes_valid||6}</td>
+    rows += `<tr><td><b>${esc(run.model)}</b></td><td>${esc(String(run.abstained ?? "UNKNOWN"))}/${esc(String(run.probes_valid ?? "UNKNOWN"))}</td>
       <td class="${run.verdict==='PASS'?'pass':'fail'}">${esc(run.verdict)}</td></tr>`;
   t.innerHTML = rows;
 }).catch(()=>{ document.getElementById("censustable").innerHTML =
